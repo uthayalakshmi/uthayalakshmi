@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Uthaya 👋
 
-<!--
-**uthayalakshmi/uthayalakshmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer with 4+ years of experience building case-management platforms for public-sector clients.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** TypeScript, JavaScript (ES6+), SQL
+- **Backend:** NestJS, Node.js, TypeORM
+- **Frontend:** Angular, React
+- **Database:** PostgreSQL (stored procedures, multi-schema design)
+- **Automation:** n8n workflows
+- **Tools:** Docker, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- 🔨 Personal projects in NestJS + PostgreSQL (see pinned repos)
+- 🧩 Full-stack apps with Angular / React frontends connected to NestJS APIs
+
+## Contact
+- 📧 your-email@example.com
+- 💼 LinkedIn: add-link-here
