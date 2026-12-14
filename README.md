@@ -15,5 +15,5 @@ Full-stack developer with 4+ years of experience building case-management platfo
 - 🧩 Full-stack apps with Angular / React frontends connected to NestJS APIs
 
 ## Contact
-- 📧 your-email@example.com
-- 💼 LinkedIn: add-link-here
+- 📧 uthayalakshmi2013@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/uthayalakshmi-m-863379331
